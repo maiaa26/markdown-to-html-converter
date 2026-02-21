@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Markdown to HTML Converter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="page-header">
+    <h1>Markdown to HTML Converter</h1>
+    <p class="subtitle">Type Markdown → get raw HTML + live preview</p>
+  </header>
+
+  <main id="container" class="grid">
+    <section class="panel">
+      <h2>Markdown Input</h2>
+      <textarea id="markdown-input" placeholder="Enter your markdown here..."></textarea>
+    </section>
+
+    <section class="panel">
+      <h2>Raw HTML Output</h2>
+      <div id="html-output"></div>
+    </section>
+
+    <section class="panel">
+      <h2>HTML Preview</h2>
+      <div id="preview"></div>
+    </section>
+  </main>
+
+ 
+  <script src="script.js"></script>
+</body>
+</html>
